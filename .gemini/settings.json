@@ -1,4 +1,4 @@
-﻿{
+{
   "tools": {
     "autoAccept": [
       ".venv/Scripts/python.exe",
