@@ -1,0 +1,14 @@
+﻿{
+  "tools": {
+    "autoAccept": [
+      ".venv/Scripts/python.exe",
+      ".venv/Scripts/pytest.exe",
+      "pytest",
+      "git status",
+      "git diff"
+    ]
+  },
+  "model": {
+    "thinkingLevel": "high"
+  }
+}
